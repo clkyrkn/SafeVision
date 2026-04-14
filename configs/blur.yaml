@@ -1,0 +1,17 @@
+seed: 42
+
+dataset:
+  name: gtsrb
+  image_size: 224
+  batch_size: 64
+  num_workers: 4
+
+model:
+  name: resnet18
+  num_classes: 43
+  pretrained: true
+
+evaluation:
+  corruption: blur
+  severity: 2
+  output_dir: outputs/blur_s2
